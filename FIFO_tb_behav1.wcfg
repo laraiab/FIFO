@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="FIFO_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="FIFO_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="123.201 ns"></ZoomEndTime>
+      <Cursor1Time time="0.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="73"></NameColumnWidth>
+      <ValueColumnWidth column_width="72"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="26" />
+   <wvobject fp_name="/FIFO_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/datain_top" type="array">
+      <obj_property name="ElementShortName">datain_top[7:0]</obj_property>
+      <obj_property name="ObjectShortName">datain_top[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dataout_top" type="array">
+      <obj_property name="ElementShortName">dataout_top[7:0]</obj_property>
+      <obj_property name="ObjectShortName">dataout_top[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/fifo1/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/fifo1/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/fifo1/wrebl" type="logic">
+      <obj_property name="ElementShortName">wrebl</obj_property>
+      <obj_property name="ObjectShortName">wrebl</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/fifo1/rdebl" type="logic">
+      <obj_property name="ElementShortName">rdebl</obj_property>
+      <obj_property name="ObjectShortName">rdebl</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/fifo1/datain" type="array">
+      <obj_property name="ElementShortName">datain[7:0]</obj_property>
+      <obj_property name="ObjectShortName">datain[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/fifo1/dataout" type="array">
+      <obj_property name="ElementShortName">dataout[7:0]</obj_property>
+      <obj_property name="ObjectShortName">dataout[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/fifo1/full" type="logic">
+      <obj_property name="ElementShortName">full</obj_property>
+      <obj_property name="ObjectShortName">full</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/fifo1/empty" type="logic">
+      <obj_property name="ElementShortName">empty</obj_property>
+      <obj_property name="ObjectShortName">empty</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/fifo1/wrptr" type="array">
+      <obj_property name="ElementShortName">wrptr[2:0]</obj_property>
+      <obj_property name="ObjectShortName">wrptr[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/fifo1/rdptr" type="array">
+      <obj_property name="ElementShortName">rdptr[2:0]</obj_property>
+      <obj_property name="ObjectShortName">rdptr[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/fifo1/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/fifo1/mem" type="array">
+      <obj_property name="ElementShortName">mem[0:7][7:0]</obj_property>
+      <obj_property name="ObjectShortName">mem[0:7][7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/mod2/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/mod2/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/mod2/datain" type="array">
+      <obj_property name="ElementShortName">datain[7:0]</obj_property>
+      <obj_property name="ObjectShortName">datain[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/mod2/dataout" type="array">
+      <obj_property name="ElementShortName">dataout[7:0]</obj_property>
+      <obj_property name="ObjectShortName">dataout[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/mod2/rdebl" type="logic">
+      <obj_property name="ElementShortName">rdebl</obj_property>
+      <obj_property name="ObjectShortName">rdebl</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/mod2/ps" type="array">
+      <obj_property name="ElementShortName">ps[1:0]</obj_property>
+      <obj_property name="ObjectShortName">ps[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/mod2/ns" type="array">
+      <obj_property name="ElementShortName">ns[1:0]</obj_property>
+      <obj_property name="ObjectShortName">ns[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/mod2/idle" type="array">
+      <obj_property name="ElementShortName">idle[1:0]</obj_property>
+      <obj_property name="ObjectShortName">idle[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/mod2/s1" type="array">
+      <obj_property name="ElementShortName">s1[1:0]</obj_property>
+      <obj_property name="ObjectShortName">s1[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIFO_tb/dut/mod2/data_state" type="array">
+      <obj_property name="ElementShortName">data_state[1:0]</obj_property>
+      <obj_property name="ObjectShortName">data_state[1:0]</obj_property>
+   </wvobject>
+</wave_config>
